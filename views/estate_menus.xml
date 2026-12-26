@@ -18,4 +18,12 @@
         parent="estate_first_level_menu"
         action="estate_property_action"
     />
+     <!-- Property Types Menu -->
+    <menuitem
+        id="estate_property_type_menu"
+        name="Property Types"
+        parent="estate_menu_root"
+        action="estate_property_type_action"
+        sequence="10"
+    />
 </odoo>
