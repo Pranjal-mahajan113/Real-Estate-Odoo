@@ -63,8 +63,30 @@
                                 <field name="garden_orientation"/>
                                 <field name="active"/>
                                 <field name="state"/>
+                                <field name="tag_ids" widget="many2many_tags"/>
                             </group>
                         </page>
+                        <page string="Sales">
+                          <group>
+                           <field name="buyer_id"/>
+                            <field name="salesperson_id"/>
+                           </group>
+    
+                        </page>
+                        <page string="Offers">
+
+    <field name="offer_ids">
+
+        <list editable="bottom">
+            <field name="price"/>
+            <field name="partner_id"/>
+            <field name="status"/>
+        </list>
+
+    </field>
+
+</page>
+   
                     </notebook>
                 </sheet>
             </form>

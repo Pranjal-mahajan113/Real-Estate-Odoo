@@ -26,4 +26,10 @@
         action="estate_property_type_action"
         sequence="10"
     />
+    <menuitem
+    id="estate_property_tag_menu"
+    name="Property Tags"
+    parent="estate_menu_root"
+    action="estate_property_tag_action"
+/>
 </odoo>
