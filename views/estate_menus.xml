@@ -32,4 +32,5 @@
     parent="estate_menu_root"
     action="estate_property_tag_action"
 />
+
 </odoo>

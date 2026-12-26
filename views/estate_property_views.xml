@@ -24,7 +24,7 @@
         </field>
     </record>
 
-    <!-- Form View: YAHAN ADD KARNA HAI -->
+    <!-- Form View -->
     <record id="estate_property_view_form" model="ir.ui.view">
         <field name="name">estate.property.form</field>
         <field name="model">estate.property</field>
@@ -73,18 +73,16 @@
                            </group>
     
                         </page>
-                        <page string="Offers">
-
+                      <page string="Offers">
     <field name="offer_ids">
-
-        <list editable="bottom">
+        <list editable="bottom" create="1">
             <field name="price"/>
             <field name="partner_id"/>
+            <field name="property_id"/>
+
             <field name="status"/>
         </list>
-
     </field>
-
 </page>
    
                     </notebook>
